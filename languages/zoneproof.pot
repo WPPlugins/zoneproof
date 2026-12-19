@@ -1,0 +1,439 @@
+# Copyright (C) 2026 Zignites
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ZoneProof – Shipping Zone Tester for WooCommerce 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zoneproof\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-12T18:16:54+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: zoneproof\n"
+
+#. Plugin Name of the plugin
+#: zoneproof.php
+msgid "ZoneProof – Shipping Zone Tester for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: zoneproof.php
+msgid "Save sample destinations and check which WooCommerce shipping zone each one matches after you change your shipping settings."
+msgstr ""
+
+#. Author of the plugin
+#: zoneproof.php
+msgid "Zignites"
+msgstr ""
+
+#. Author URI of the plugin
+#: zoneproof.php
+msgid "https://zignites.com"
+msgstr ""
+
+#: zoneproof.php:77
+msgid "Shipping zone checks"
+msgstr ""
+
+#: zoneproof.php:119
+#: zoneproof.php:120
+#: zoneproof.php:1501
+msgid "ZoneProof"
+msgstr ""
+
+#: zoneproof.php:180
+#: zoneproof.php:1420
+msgid "Any state"
+msgstr ""
+
+#: zoneproof.php:181
+#: zoneproof.php:1414
+msgid "No states for this country"
+msgstr ""
+
+#: zoneproof.php:197
+msgid "Open tester"
+msgstr ""
+
+#: zoneproof.php:209
+msgid "Rest of the world"
+msgstr ""
+
+#: zoneproof.php:226
+msgid "You are not allowed to manage shipping zone checks."
+msgstr ""
+
+#: zoneproof.php:236
+#: zoneproof.php:1686
+msgid "WooCommerce must be active to use ZoneProof."
+msgstr ""
+
+#. translators: %s: minimum order amount.
+#: zoneproof.php:930
+#, php-format
+msgid "Free on orders of %s or more"
+msgstr ""
+
+#. translators: %s: minimum order amount.
+#: zoneproof.php:937
+#, php-format
+msgid "Free with a coupon or on orders of %s or more"
+msgstr ""
+
+#. translators: %s: minimum order amount.
+#: zoneproof.php:941
+#, php-format
+msgid "Free with a coupon on orders of %s or more"
+msgstr ""
+
+#: zoneproof.php:944
+msgid "Free with a coupon"
+msgstr ""
+
+#: zoneproof.php:947
+#: zoneproof.php:973
+msgid "Check at checkout"
+msgstr ""
+
+#: zoneproof.php:1120
+msgid "Pass"
+msgstr ""
+
+#: zoneproof.php:1121
+msgid "Zone mismatch"
+msgstr ""
+
+#: zoneproof.php:1122
+msgid "Expected zone deleted"
+msgstr ""
+
+#: zoneproof.php:1123
+msgid "Could not check"
+msgstr ""
+
+#: zoneproof.php:1143
+#: zoneproof.php:1544
+msgid "Deleted zone"
+msgstr ""
+
+#. translators: %d: number of saved checks.
+#: zoneproof.php:1193
+#, php-format
+msgid "Shipping zones changed. Your %d saved check still matches its expected zone."
+msgid_plural "Shipping zones changed. All %d saved checks still match their expected zones."
+msgstr[0] ""
+msgstr[1] ""
+
+#: zoneproof.php:1203
+#: zoneproof.php:1223
+msgid "ZoneProof:"
+msgstr ""
+
+#. translators: 1: number of checks that changed, 2: total number of checks.
+#: zoneproof.php:1211
+#, php-format
+msgid "%1$d of %2$d saved checks no longer matches its expected zone."
+msgid_plural "%1$d of %2$d saved checks no longer match their expected zones."
+msgstr[0] ""
+msgstr[1] ""
+
+#: zoneproof.php:1226
+msgid "Review checks"
+msgstr ""
+
+#: zoneproof.php:1228
+msgid "Dismiss"
+msgstr ""
+
+#: zoneproof.php:1256
+msgid "Check saved."
+msgstr ""
+
+#: zoneproof.php:1257
+msgid "Check updated."
+msgstr ""
+
+#: zoneproof.php:1258
+msgid "Check removed."
+msgstr ""
+
+#: zoneproof.php:1259
+msgid "Check the destination fields and select an existing zone."
+msgstr ""
+
+#: zoneproof.php:1260
+msgid "Enter the sample cart value as a plain number, such as 50 or 49.99, or leave it empty."
+msgstr ""
+
+#: zoneproof.php:1261
+msgid "Choose a state from the list for the selected country, or choose Any state."
+msgstr ""
+
+#: zoneproof.php:1262
+#: zoneproof.php:1580
+msgid "You have reached the maximum number of checks. Remove one to add another."
+msgstr ""
+
+#: zoneproof.php:1263
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: zoneproof.php:1264
+msgid "Choose a CSV file to import."
+msgstr ""
+
+#. translators: %s: maximum file size, such as 100 KB.
+#: zoneproof.php:1266
+#, php-format
+msgid "The file could not be read. Upload a .csv file of %s or less."
+msgstr ""
+
+#: zoneproof.php:1267
+msgid "The file needs a header row with at least the label, country, and zone columns. Nothing was imported."
+msgstr ""
+
+#. translators: %d: maximum number of checks.
+#: zoneproof.php:1269
+#, php-format
+msgid "Importing this file would go over the limit of %d checks. Nothing was imported."
+msgstr ""
+
+#: zoneproof.php:1270
+msgid "The file has no checks to import."
+msgstr ""
+
+#. translators: %d: number of imported checks.
+#: zoneproof.php:1304
+#, php-format
+msgid "Imported %d check."
+msgid_plural "Imported %d checks."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of skipped rows.
+#: zoneproof.php:1308
+#, php-format
+msgid "Skipped %d row that matches a saved check."
+msgid_plural "Skipped %d rows that match saved checks."
+msgstr[0] ""
+msgstr[1] ""
+
+#: zoneproof.php:1334
+msgid "check the name, country, and postcode."
+msgstr ""
+
+#: zoneproof.php:1335
+msgid "the state code is not listed for this country."
+msgstr ""
+
+#: zoneproof.php:1336
+msgid "the cart value must be a plain number, such as 49.99."
+msgstr ""
+
+#: zoneproof.php:1337
+msgid "no shipping zone has this name."
+msgstr ""
+
+#: zoneproof.php:1338
+msgid "more than one shipping zone has this name."
+msgstr ""
+
+#. translators: 1: row number in the CSV file, 2: what is wrong with the row.
+#: zoneproof.php:1344
+#, php-format
+msgid "Row %1$d: %2$s"
+msgstr ""
+
+#. translators: %d: number of rows with problems.
+#: zoneproof.php:1353
+#, php-format
+msgid "Nothing was imported. %d row needs fixing:"
+msgid_plural "Nothing was imported. %d rows need fixing:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of rows not listed.
+#: zoneproof.php:1371
+#, php-format
+msgid "And %d more row."
+msgid_plural "And %d more rows."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: state code.
+#: zoneproof.php:1427
+#, php-format
+msgid "%s (not listed by WooCommerce)"
+msgstr ""
+
+#: zoneproof.php:1454
+msgid "Could not load methods"
+msgstr ""
+
+#: zoneproof.php:1458
+msgid "No shipping methods"
+msgstr ""
+
+#: zoneproof.php:1466
+msgid "Free"
+msgstr ""
+
+#: zoneproof.php:1503
+msgid "Save sample destinations with the zone you expect. Open this page after changing shipping zones to see which zone each destination matches now."
+msgstr ""
+
+#: zoneproof.php:1506
+msgid "Run checks again"
+msgstr ""
+
+#: zoneproof.php:1509
+msgid "Destination"
+msgstr ""
+
+#: zoneproof.php:1510
+msgid "Expected zone"
+msgstr ""
+
+#: zoneproof.php:1511
+msgid "Actual zone"
+msgstr ""
+
+#: zoneproof.php:1512
+msgid "Result"
+msgstr ""
+
+#: zoneproof.php:1513
+msgid "Methods and rates"
+msgstr ""
+
+#: zoneproof.php:1514
+msgid "Actions"
+msgstr ""
+
+#. translators: %s: check name.
+#: zoneproof.php:1529
+#, php-format
+msgid "Remove check: %s"
+msgstr ""
+
+#. translators: %s: check name.
+#: zoneproof.php:1531
+#: zoneproof.php:1573
+#, php-format
+msgid "Edit check: %s"
+msgstr ""
+
+#. translators: %s: sample cart value with currency.
+#: zoneproof.php:1540
+#, php-format
+msgid "Cart value: %s"
+msgstr ""
+
+#: zoneproof.php:1549
+msgid "Edit"
+msgstr ""
+
+#: zoneproof.php:1553
+msgid "Remove"
+msgstr ""
+
+#: zoneproof.php:1566
+msgid "Methods and rates are for the actual zone, using one sample item with no shipping class at the cart value saved with the check. Costs exclude tax. Coupons, shipping classes, and live carrier rates should still be tested at checkout."
+msgstr ""
+
+#: zoneproof.php:1577
+msgid "Add a destination check"
+msgstr ""
+
+#: zoneproof.php:1587
+msgid "Check name"
+msgstr ""
+
+#: zoneproof.php:1589
+msgid "Country or region"
+msgstr ""
+
+#: zoneproof.php:1595
+msgid "State, optional"
+msgstr ""
+
+#: zoneproof.php:1597
+msgid "Postcode, if applicable"
+msgstr ""
+
+#: zoneproof.php:1599
+msgid "Sample cart value, optional (e.g. 49.99)"
+msgstr ""
+
+#: zoneproof.php:1601
+msgid "Expected shipping zone"
+msgstr ""
+
+#: zoneproof.php:1603
+msgid "Choose a zone"
+msgstr ""
+
+#: zoneproof.php:1610
+msgid "Update and check destination"
+msgstr ""
+
+#: zoneproof.php:1611
+msgid "Cancel"
+msgstr ""
+
+#: zoneproof.php:1614
+msgid "Save and check destination"
+msgstr ""
+
+#: zoneproof.php:1619
+msgid "Import and export"
+msgstr ""
+
+#: zoneproof.php:1620
+msgid "Reuse checks on another store with a CSV file. The columns are label, country, state, postcode, zone, and cart_value. Use two-letter country codes, WooCommerce state codes, and zone names as they appear in WooCommerce."
+msgstr ""
+
+#: zoneproof.php:1623
+msgid "Export checks"
+msgstr ""
+
+#: zoneproof.php:1627
+msgid "You have reached the maximum number of checks, so there is no room to import more."
+msgstr ""
+
+#: zoneproof.php:1630
+msgid "CSV file to import"
+msgstr ""
+
+#. translators: 1: maximum file size, 2: maximum number of checks.
+#: zoneproof.php:1637
+#, php-format
+msgid "Up to %1$s and %2$d checks. Every row is checked like the form above. If any row has a problem, nothing is imported. Rows that match a saved check are skipped."
+msgstr ""
+
+#: zoneproof.php:1644
+msgid "Import checks"
+msgstr ""
+
+#: zoneproof.php:1697
+msgid "No checks saved. Add some under WooCommerce > ZoneProof."
+msgstr ""
+
+#. translators: 1: number of failed checks, 2: total number of checks.
+#: zoneproof.php:1709
+#, php-format
+msgid "%1$d of %2$d check failed."
+msgid_plural "%1$d of %2$d checks failed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of checks.
+#: zoneproof.php:1719
+#, php-format
+msgid "%d check passed."
+msgid_plural "All %d checks passed."
+msgstr[0] ""
+msgstr[1] ""
